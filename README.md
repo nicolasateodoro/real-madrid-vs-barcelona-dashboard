@@ -203,5 +203,9 @@ Essas fontes são identificadas na aplicação como referências dos dados utili
 ## 👨‍💻 Autor
 
 **Nicolas Teodoro**
+Linkedin: www.linkedin.com/in/nícolas-teodoro
+
+Github: https://github.com/nicolasateodoro
 
 Projeto desenvolvido como parte do meu portfólio de **Python, análise de dados e visualização de informações**.
+
